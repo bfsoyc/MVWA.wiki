@@ -1,2 +1,1 @@
-download the data, unzip and copy the corresponding files in following path:
-./data/SICK/SICK.txt # the raw data of SICK dataset
+The page is intentionally blank.
